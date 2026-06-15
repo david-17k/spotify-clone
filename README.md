@@ -1,16 +1,73 @@
-# React + Vite
+# 🎵 Spotify Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully responsive Spotify-inspired music streaming web app built with **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> 🔗 Coming soon
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🎧 Spotify-inspired UI design
+- 🎵 Music player with playback controls
+- 📱 Fully responsive layout
+- 🔀 Navigation with React Router
+- 🎨 Styled with Tailwind CSS
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Version |
+|------------|---------|
+| React | ^19.2.6 |
+| React Router DOM | ^7.16.0 |
+| Vite | ^8.0.12 |
+| Tailwind CSS | ^3.3.3 |
+
+---
+
+## 📦 Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/david-17k/spotify-clone.git
+
+# Navigate into the project
+cd spotify-clone
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+App runs at `http://localhost:5173`
+
+---
+
+## 🧰 Available Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+
+---
+
+## 🙌 Author
+
+**David Living ston chindada**  
+GitHub:
