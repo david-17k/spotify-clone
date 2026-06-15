@@ -11,7 +11,7 @@ A fully responsive Spotify-inspired music streaming web app built with **React**
 
 ## 🚀 Live Demo
 
-> 🔗 Coming soon
+>  > 🔗 [Live Demo](https://spotify-clone-neon-mu.vercel.app)
 
 ---
 
